@@ -13,7 +13,7 @@ TodoList App is a simple application that helps users be more organised and focu
 * Showing the number of active todos left
 
 ## TABLE OF CONTENTS
-1. Installation
+1. [Installation](https://github.com/NicoleAMS/enhance-project/wiki/1.-Installation)
 2. Design and Structure
 3. Reference Guide
 4. Competitor Performance Audit
